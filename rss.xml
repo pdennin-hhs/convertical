@@ -6,7 +6,7 @@
     <link>https://pdennin-hhs,convertical.github.io/pdennin-hhs,convertical/</link>
     
       <item>
-        <title>Tue, Dec 1st at 4:30 PM: GIRLS (JV) BASKETBALL [S]</title>
+        <title>4:30 PM: GIRLS (JV) BASKETBALL [S]</title>
         <description>Home Game
 Haverford High School GIRLS (JV) BASKETBALL
 North Penn High School GIRLS (JV) BASKETBALL
@@ -17,7 +17,7 @@ For more details about this event or other information about your school please 
       </item>
     
       <item>
-        <title>Tue, Dec 1st at 6:00 PM: BOYS (JV) BASKETBALL [S]</title>
+        <title>6:00 PM: BOYS (JV) BASKETBALL [S]</title>
         <description>Away Game
 Haverford High School BOYS (JV) BASKETBALL
 @ Neshaminy High School BOYS (JV) BASKETBALL
@@ -28,7 +28,7 @@ For more details about this event or other information about your school please 
       </item>
     
       <item>
-        <title>Tue, Dec 1st at 6:00 PM: GIRLS (V) BASKETBALL [S]</title>
+        <title>6:00 PM: GIRLS (V) BASKETBALL [S]</title>
         <description>Home Game
 Haverford High School GIRLS (V) BASKETBALL
 North Penn High School GIRLS (V) BASKETBALL
@@ -39,7 +39,7 @@ For more details about this event or other information about your school please 
       </item>
     
       <item>
-        <title>Tue, Dec 1st at 7:00 PM: BOYS (V) BASKETBALL [S]</title>
+        <title>7:00 PM: BOYS (V) BASKETBALL [S]</title>
         <description>Away Game
 Haverford High School BOYS (V) BASKETBALL
 @ Neshaminy High School BOYS (V) BASKETBALL
@@ -1226,13 +1226,13 @@ For more details about this event or other information about your school please 
       </item>
     
       <item>
-        <title>Mon, Jan 11th at 3:15 PM: MIXED (V) BOCCE [A]</title>
+        <title>Mon, Jan 11th at 3:00 PM: MIXED (V) BOCCE [A]</title>
         <description>Away Game
 @ Ridley High School MIXED (V) BOCCE
 Haverford High School MIXED (V) BOCCE
-Facility name: Ridley High School
+Facility name: Ridley High Green Gym
 For more details about this event or other information about your school please go to http://digitalsports.com and find your school.</description>
-        <pubDate>Mon, 11 Jan 2027 15:15:00 GMT</pubDate>
+        <pubDate>Mon, 11 Jan 2027 15:00:00 GMT</pubDate>
         <link>https://hhs.haverford.k12.pa.us/cf_calendar/feed.cfm?type=ical&amp;feedID=47B79DB289374C72A8D3C80E0200E5E9</link>
       </item>
     
@@ -1270,6 +1270,17 @@ For more details about this event or other information about your school please 
       </item>
     
       <item>
+        <title>Tue, Jan 12th at 5:15 PM: BOYS (JV) BASKETBALL [A]</title>
+        <description>Away Game
+Haverford High School BOYS (JV) BASKETBALL
+@ Strath Haven High School BOYS (JV) BASKETBALL
+Facility name: Strath Haven High School Gym
+For more details about this event or other information about your school please go to http://digitalsports.com and find your school.</description>
+        <pubDate>Tue, 12 Jan 2027 17:15:00 GMT</pubDate>
+        <link>https://hhs.haverford.k12.pa.us/cf_calendar/feed.cfm?type=ical&amp;feedID=47B79DB289374C72A8D3C80E0200E5E9</link>
+      </item>
+    
+      <item>
         <title>Tue, Jan 12th at 5:15 PM: GIRLS (JV) BASKETBALL [H]</title>
         <description>Home Game
 Haverford High School GIRLS (JV) BASKETBALL
@@ -1277,17 +1288,6 @@ Strath Haven High School GIRLS (JV) BASKETBALL
 Facility name: HHS GYM - 
 For more details about this event or other information about your school please go to http://digitalsports.com and find your school.</description>
         <pubDate>Tue, 12 Jan 2027 17:15:00 GMT</pubDate>
-        <link>https://hhs.haverford.k12.pa.us/cf_calendar/feed.cfm?type=ical&amp;feedID=47B79DB289374C72A8D3C80E0200E5E9</link>
-      </item>
-    
-      <item>
-        <title>Tue, Jan 12th at 5:30 PM: BOYS (JV) BASKETBALL [A]</title>
-        <description>Away Game
-Haverford High School BOYS (JV) BASKETBALL
-@ Strath Haven High School BOYS (JV) BASKETBALL
-Facility name: Strath Haven High School Gym
-For more details about this event or other information about your school please go to http://digitalsports.com and find your school.</description>
-        <pubDate>Tue, 12 Jan 2027 17:30:00 GMT</pubDate>
         <link>https://hhs.haverford.k12.pa.us/cf_calendar/feed.cfm?type=ical&amp;feedID=47B79DB289374C72A8D3C80E0200E5E9</link>
       </item>
     
@@ -1417,6 +1417,17 @@ Haverford High School GIRLS (V) BASKETBALL
 Facility name: Marple Newtown High School Gym
 For more details about this event or other information about your school please go to http://digitalsports.com and find your school.</description>
         <pubDate>Thu, 14 Jan 2027 19:00:00 GMT</pubDate>
+        <link>https://hhs.haverford.k12.pa.us/cf_calendar/feed.cfm?type=ical&amp;feedID=47B79DB289374C72A8D3C80E0200E5E9</link>
+      </item>
+    
+      <item>
+        <title>Fri, Jan 15th at 4:00 PM: GIRLS (FR) BASKETBALL [A]</title>
+        <description>Away Game
+Haverford High School GIRLS (FR) BASKETBALL
+@ Lower Merion High School GIRLS (FR) BASKETBALL
+Facility name: Bryant Gymnasium
+For more details about this event or other information about your school please go to http://digitalsports.com and find your school.</description>
+        <pubDate>Fri, 15 Jan 2027 16:00:00 GMT</pubDate>
         <link>https://hhs.haverford.k12.pa.us/cf_calendar/feed.cfm?type=ical&amp;feedID=47B79DB289374C72A8D3C80E0200E5E9</link>
       </item>
     
@@ -1587,17 +1598,6 @@ For more details about this event or other information about your school please 
 Haverford High School BOYS (FR) BASKETBALL
 Ridley High School BOYS (FR) BASKETBALL
 Facility name: HHS GYM - 
-For more details about this event or other information about your school please go to http://digitalsports.com and find your school.</description>
-        <pubDate>Thu, 21 Jan 2027 15:45:00 GMT</pubDate>
-        <link>https://hhs.haverford.k12.pa.us/cf_calendar/feed.cfm?type=ical&amp;feedID=47B79DB289374C72A8D3C80E0200E5E9</link>
-      </item>
-    
-      <item>
-        <title>Thu, Jan 21st at 3:45 PM: GIRLS (FR) BASKETBALL [A]</title>
-        <description>Away Game
-Haverford High School GIRLS (FR) BASKETBALL
-@ Ridley High School GIRLS (FR) BASKETBALL
-Facility name: Ridley High Green Gym
 For more details about this event or other information about your school please go to http://digitalsports.com and find your school.</description>
         <pubDate>Thu, 21 Jan 2027 15:45:00 GMT</pubDate>
         <link>https://hhs.haverford.k12.pa.us/cf_calendar/feed.cfm?type=ical&amp;feedID=47B79DB289374C72A8D3C80E0200E5E9</link>
