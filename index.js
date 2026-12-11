@@ -72,6 +72,7 @@ async function generateRss() {
           return !title.toLowerCase().includes('elementary') && !title.toLowerCase().includes('middle school') && !title.toLowerCase().includes('7th gr') && !title.toLowerCase().includes('8th gr') && !title.toLowerCase().includes('6th gr') && !title.toLowerCase().includes('school board') && !title.toLowerCase().includes('dr. hayes');
         })
         .map(event => {
+          title = title.replace(/High School/gi, 'HS');
           const startDate = new Date(event.start);
           const formattedDate = formatDate(startDate);
           return {
@@ -80,6 +81,11 @@ async function generateRss() {
             pubDate: startDate.toUTCString(), // Ensure this is the start date in UTC
             link: event.url || url,
           };
+        })
+        .filter((item, index, self) => {
+          return index === self.findIndex(t => (
+            t.title === item.title && t.pubDate === item.pubDate
+          ));
         })
         .sort((a, b) => new Date(a.pubDate) - new Date(b.pubDate));
       allItems.push(...items);
