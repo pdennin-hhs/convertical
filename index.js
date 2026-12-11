@@ -69,7 +69,7 @@ async function generateRss() {
         .filter(event => {
           // Exclude events with 'Elementary' or 'Middle School' in the title (case-insensitive)
           const title = event.summary || '';
-          return !title.toLowerCase().includes('elementary') && !title.toLowerCase().includes('middle school') && !title.toLowerCase().includes('7th gr') && !title.toLowerCase().includes('8th gr') && !title.toLowerCase().includes('6th gr') && !title.toLowerCase().includes('school board') && !title.toLowerCase().includes('dr. hayes');
+          return !title.toLowerCase().includes('elementary') && !title.toLowerCase().includes('middle school') && !title.toLowerCase().includes('7th gr') && !title.toLowerCase().includes('8th gr') && !title.toLowerCase().includes('6th gr') && !title.toLowerCase().includes('school board') && !title.toLowerCase().includes('dr. hayes') && !title.toLowerCase().includes('ms') && !title.toLowerCase().includes('pmea');
         })
         .map(event => {
           title = title.replace(/High School/gi, 'HS');
