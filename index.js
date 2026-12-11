@@ -53,7 +53,7 @@ function formatDate(date) {
     if (isToday) {
       return `${formattedHours}:${minutes} ${ampm}`;
     }
-    return `${weekday}, ${month} ${day}${getOrdinalSuffix(day)} at ${formattedHours}:${minutes} ${ampm}`;  
+    return `${weekday}, ${month} ${day}${getOrdinalSuffix(day)} at ${formattedHours}:${minutes} ${ampm}`;
   }
 }
 
@@ -67,21 +67,31 @@ async function generateRss() {
       const items = Object.values(data)
         .filter(event => event.type === 'VEVENT')
         .filter(event => {
-          // Exclude events with 'Elementary' or 'Middle School' in the title (case-insensitive)
+          // Exclude events with specific terms in the title (case-insensitive)
           const title = event.summary || '';
-          return !title.toLowerCase().includes('elementary') && !title.toLowerCase().includes('middle school') && !title.toLowerCase().includes('7th gr') && !title.toLowerCase().includes('8th gr') && !title.toLowerCase().includes('6th gr') && !title.toLowerCase().includes('school board') && !title.toLowerCase().includes('dr. hayes') && !title.toLowerCase().includes('ms') && !title.toLowerCase().includes('pmea');
+          return !title.toLowerCase().includes('elementary') &&
+                 !title.toLowerCase().includes('middle school') &&
+                 !title.toLowerCase().includes('7th gr') &&
+                 !title.toLowerCase().includes('8th gr') &&
+                 !title.toLowerCase().includes('6th gr') &&
+                 !title.toLowerCase().includes('school board') &&
+                 !title.toLowerCase().includes('dr. hayes') &&
+                 !title.toLowerCase().includes('ms') &&
+                 !title.toLowerCase().includes('pmea');
         })
         .map(event => {
+          let title = event.summary || '';
           title = title.replace(/High School/gi, 'HS');
           const startDate = new Date(event.start);
           const formattedDate = formatDate(startDate);
           return {
-            title: `${formattedDate}: ${event.summary}`,
+            title: `${formattedDate}: ${title}`,
             description: event.description || '',
             pubDate: startDate.toUTCString(), // Ensure this is the start date in UTC
             link: event.url || url,
           };
         })
+        // Remove duplicate events with the same title and time
         .filter((item, index, self) => {
           return index === self.findIndex(t => (
             t.title === item.title && t.pubDate === item.pubDate
